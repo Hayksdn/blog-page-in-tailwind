@@ -1,4 +1,3 @@
-
 import { useState } from "react";
 import HeroSection from "./modules/heroSection";
 import BlogSection from "./modules/blogSection";
@@ -7,13 +6,8 @@ const Root = () => {
 
   return (
     <>
-      <HeroSection 
-      searchTerm={searchTerm} setSearchTerm={setSearchTerm} 
-      
-      />
-      <BlogSection 
-      searchTerm={searchTerm} 
-      />
+      <HeroSection searchTerm={searchTerm} setSearchTerm={setSearchTerm} />
+      <BlogSection searchTerm={searchTerm} />
     </>
   );
 };
